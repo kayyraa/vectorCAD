@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="shortcut icon" href="images/Favicon.svg" type="image/x-icon">
+        <link rel="stylesheet" href="scripts/style/style.css">
+        
+        <script type="module" src="scripts/global.d.js"></script>
+
+        <title>vectorCAD</title>
+    </head>
+    <body>
+        <canvas class="Canvas"></canvas>
+        <div class="Dashboard">
+            <img style="filter: brightness(0);" src="images/Favicon.svg">
+            <span>Pen</span>
+            <div>
+                <span class="ThicknessLabel">Thickness: 2.0px</span>
+            </div>
+        </div>
+        <div class="Toolbar">
+            <div class="Drawing"></div>
+            <vr></vr>
+            <div class="Scene">
+                <div class="Undo"><img src="images/Undo.svg"><span class="Tooltip">Undo</span></div>
+                <div class="Redo"><img src="images/Redo.svg"><span class="Tooltip">Redo</span></div>
+                <div class="Plus"><img src="images/Plus.svg"><span class="Tooltip">Increase Thickness</span></div>
+                <div class="Minus"><img src="images/Minus.svg"><span class="Tooltip">Decrease Thickness</span></div>
+            </div>
+            <vr></vr>
+            <div class="File">
+                <div class="Save"><img src="images/Save.svg"><span class="Tooltip">Save</span></div>
+                <div class="Load"><img src="images/Load.svg"><span class="Tooltip">Load</span></div>
+            </div>
+        </div>
+    </body>
+</html>

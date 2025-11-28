@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap");
+
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    margin: 0;
+    overflow: hidden;
+}
+
+* {
+    font-family: "Google Sans Code";
+    transition: all 0.25s ease;
+}
+
+.Canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.Dashboard {
+    display: flex;
+    flex-direction: column;
+
+    user-select: none;
+
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    width: 20%;
+    height: 20%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px dashed rgba(0, 0, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0.03125);
+    overflow: hidden;
+}
+
+.Dashboard span {
+    font-size: 12px;
+}
+
+.Dashboard hr {
+    width: 100%;
+    border: 1px solid transparent;
+    border-image: repeating-linear-gradient(
+        to right,
+        rgb(0, 0, 0) 0,
+        rgb(0, 0, 0) 12px,
+        transparent 0px,
+        transparent 16px
+    ) 1 stretch;
+    box-sizing: border-box;
+    margin: 8px 0;
+}
+
+.Dashboard img {
+    width: 24px;
+    aspect-ratio: 1 / 1;
+}
+
+.Dashboard > header {
+    text-shadow: rgb(0, 0, 0) 0 0 16px;
+}
+
+.Dashboard > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.Toolbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    position: absolute;
+    left: 50%;
+    bottom: 9px;
+    transform: translateX(-50%);
+
+    height: 48px;
+    width: fit-content;
+}
+
+.Toolbar > vr {
+    height: 100%;
+    width: 2px;
+    background-color: rgb(0, 0, 0);
+}
+
+.Toolbar > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px;
+
+    height: 100%;
+    width: fit-content;
+}
+
+.Toolbar > div > div {
+    position: relative;
+    height: 75%;
+    aspect-ratio: 1 / 1;
+
+    padding: 8px;
+    
+    box-sizing: border-box;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.Toolbar > div > div:hover,
+.Toolbar > div > div[Active] {
+    height: 100%;
+}
+
+.Toolbar > div > div > img {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.Toolbar > div > div > .Tooltip {
+    position: absolute;
+    top: -75%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    opacity: 0;
+
+    text-wrap: nowrap;
+    flex-wrap: nowrap;
+}
+
+.Toolbar > div > div:hover > .Tooltip {
+    opacity: 1;
+}
